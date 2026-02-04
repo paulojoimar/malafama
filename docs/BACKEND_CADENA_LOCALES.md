@@ -3,6 +3,7 @@
 ## Resumen
 Este documento detalla los cambios necesarios en el backend para soportar la funcionalidad de **Cadena de Locales** en la aplicación móvil de admin. La cadena de locales permite a un admin crear múltiples locales con el mismo menú, proveedores y configuración inicial, pero con sockets independientes y usuarios diferenciados por local.
 
+nuevo
 ---
 
 ## 1. Modelo de Datos
