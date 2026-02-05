@@ -9,7 +9,7 @@ const onboardingService = {
 
   // Paso 1: Crear mesas
   async crearMesas(cantidad, ubicacion = 'General', capacidad = 4, localId) {
-    const response = await api.post('/onboarding/paso1/mesas', {
+    const response = await api.post('/onboarding/mesas', {
       cantidad,
       ubicacion,
       capacidad,

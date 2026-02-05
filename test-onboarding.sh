@@ -42,7 +42,7 @@ echo ""
 
 # 3. Paso 1: Crear mesas
 echo "3️⃣ Paso 1: Creando 10 mesas..."
-MESAS_RESPONSE=$(curl -s -X POST "$API_URL/onboarding/paso1/mesas" \
+MESAS_RESPONSE=$(curl -s -X POST "$API_URL/onboarding/mesas" \
   -H "Authorization: Bearer $TOKEN" \
   -H "Content-Type: application/json" \
   -d '{

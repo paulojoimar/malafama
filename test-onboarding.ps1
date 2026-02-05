@@ -51,7 +51,7 @@ $mesasBody = @{
     capacidad = 4
 } | ConvertTo-Json
 
-$mesasResponse = Invoke-RestMethod -Uri "$API_URL/onboarding/paso1/mesas" `
+$mesasResponse = Invoke-RestMethod -Uri "$API_URL/onboarding/mesas" `
     -Method Post `
     -Headers $headers `
     -ContentType "application/json" `

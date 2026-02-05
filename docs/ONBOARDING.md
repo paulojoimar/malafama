@@ -27,7 +27,7 @@ Sistema de configuración inicial guiada para nuevos administradores del restaur
 | Método | Endpoint | Descripción |
 |--------|----------|-------------|
 | GET | `/estado` | Estado del onboarding (pasos completados) |
-| POST | `/paso1/mesas` | Crear mesas en bulk |
+| POST | `/mesas` | Crear mesas en bulk |
 | POST | `/paso2/preview` | Preview de scraping |
 | POST | `/paso3/importar` | Importar productos con costo/proveedor |
 | POST | `/productos/bulk` | Crear productos manualmente |
@@ -52,7 +52,7 @@ Sistema de configuración inicial guiada para nuevos administradores del restaur
   }
 }
 
-// POST /api/v1/onboarding/paso1/mesas
+// POST /api/v1/onboarding/mesas
 // Body: { cantidad: 10, ubicacion: 'General', capacidad: 4 }
 {
   success: true,
@@ -181,7 +181,7 @@ await onboardingService.completarOnboarding();
 - Select de ubicación predefinida
 - Select de capacidad (2, 4, 6, 8)
 - Preview del resumen
-- Llamada a `POST /api/v1/onboarding/paso1/mesas`
+- Llamada a `POST /api/v1/onboarding/mesas`
 
 ### Paso 2: Crear Productos
 
@@ -365,7 +365,7 @@ curl -X POST http://localhost:5000/api/v1/auth/register \
 
 3. **Paso 1: Mesas**
 ```bash
-curl -X POST http://localhost:5000/api/v1/onboarding/paso1/mesas \
+curl -X POST http://localhost:5000/api/v1/onboarding/mesas \
 -H "Authorization: Bearer $TOKEN" \
 -H "Content-Type: application/json" \
 -d '{ "cantidad": 10, "ubicacion": "General", "capacidad": 4 }'
